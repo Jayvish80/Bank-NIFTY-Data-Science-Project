@@ -1,8 +1,6 @@
 # Bank-NIFTY-Data-Science-Project
 Analysis the data in the stock markets.
 
-# Bank NIFTY Data Science Project
-
 ## Project Overview
 An interactive financial analytics dashboard
 with machine learning forecasting.
